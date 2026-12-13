@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "updated": "",
+  "count": 0,
+  "hashes": [],
+  "note": "空名单：全部放行。用开发者平台的「导出 revoke.json」覆盖本文件即可停用指定激活码。"
+}
